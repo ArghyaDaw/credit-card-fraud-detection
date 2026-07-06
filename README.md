@@ -203,19 +203,19 @@ The proposed models were evaluated on the test dataset using **ROC-AUC, Precisio
 
 ## ROC Curve
 
-<img src="outputs/ROC_curve.png" width="700">
+<img src="outputs/ROC_Curve.png" width="700">
 
 
 
 ## Confusion Matrix
 
-<img src="outputs/Confusion_matrix_dnn.png" width="500">
+<img src="outputs/Confusion_Matrix_dnn.png" width="500">
 
 
 
 ## Precision-Recall Curve
 
-<img src="outputs/Precision-Recall_Curve.png" width="700">
+<img src="outputs/Precession-Recall_Curve.png" width="700">
 
 
 
@@ -225,27 +225,11 @@ The proposed models were evaluated on the test dataset using **ROC-AUC, Precisio
 
 
 
-#  Installation
+# Requirements
 
-Clone the repository
-
-
-git clone https://github.com/ArghyaDaw/credit-card-fraud-detection.git
-
-
-Move to project directory
-
-```bash
-cd credit-card-fraud-detection
-```
-
-Install dependencies
-
-```bash
 pip install -r requirements.txt
-```
 
----
+
 
 #  Usage
 
@@ -259,7 +243,6 @@ Run all notebook cells sequentially.
 
 Alternatively, use the modular Python files inside the `src/` directory.
 
----
 
 #  Future Scope
 
