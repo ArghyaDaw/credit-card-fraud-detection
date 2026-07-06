@@ -4,7 +4,7 @@
 
 ### Intelligent Financial Fraud Detection with Deep Learning & Machine Learning
 
-<img src="images/banner.png" width="100%" alt="Project Banner">
+<img src="images/credit_crad_fraud_banner.png" width="100%" alt="Project Banner">
 
 <p>
 <img src="https://img.shields.io/badge/Python-3.10-blue?style=for-the-badge&logo=python">
