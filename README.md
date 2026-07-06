@@ -203,7 +203,7 @@ The proposed models were evaluated on the test dataset using **ROC-AUC, Precisio
 
 ## ROC Curve
 
-<img src="outputs/ROC_Curve.png" width="700">
+<img src="outputs/ROC_Curve.png" width="500">
 
 
 
@@ -215,7 +215,7 @@ The proposed models were evaluated on the test dataset using **ROC-AUC, Precisio
 
 ## Precision-Recall Curve
 
-<img src="outputs/Precession-Recall_Curve.png" width="700">
+<img src="outputs/Precession-Recall_Curve.png" width="500">
 
 
 
